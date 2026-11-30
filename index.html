@@ -24,7 +24,7 @@
             </div><!-- #origin-text -->
 
             <div class="test-wrapper">
-                <textarea id="test-area" name="textarea" rows="6" placeholder="The clock starts when you start typing."></textarea>
+                <textarea id="test-area" name="textarea" rows="6" placeholder="The clock starts when you start typing." spellcheck="false"></textarea>
             </div><!-- .test-wrapper -->
 
             <div class="meta">
@@ -32,8 +32,22 @@
                     <div class="timer">00:00:00</div>
                 </section>
 
-                <button id="reset">Start over</button>
+                <button id="reset" type="button">Start over</button>
             </div><!-- .meta -->
+
+            <div class="metrics" aria-live="polite">
+                <p>WPM: <span id="wpm">0</span></p>
+                <p>Errors: <span id="errors">0</span></p>
+            </div>
+
+            <section class="scores">
+                <h2>Top Three Scores</h2>
+                <ol id="score-list">
+                    <li>0 WPM</li>
+                    <li>0 WPM</li>
+                    <li>0 WPM</li>
+                </ol>
+            </section>
         </section><!-- .test-area -->
     </main>
 
